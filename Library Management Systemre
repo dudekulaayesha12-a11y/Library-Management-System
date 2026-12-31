@@ -1,0 +1,15 @@
+library-management-system/
+│
+├── src/
+│   ├── Main.java
+│   ├── Book.java
+│   ├── Student.java
+│   ├── Library.java
+│   └── DatabaseConnection.java
+│
+├── database/
+│   └── library.sql
+│
+├── README.md
+│
+└── .gitignore
